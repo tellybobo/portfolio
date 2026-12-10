@@ -6,15 +6,17 @@ export default function Hero() {
         <section className="mx-auto max-w-4xl px-6 py-20 md:py-32">
             <div>
                 <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-gray-900 leading-tight">
-                    Turning Ideas into Code,
-                    <span className="text-blue-600"> Building Experiences</span>
+                    Full-Stack Developer
+                    <span className="text-blue-600">
+                        {" "}
+                        Building Modern Web Applications
+                    </span>
                 </h1>
                 <p className="mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-gray-600">
-                    I'm Agbor Etah Polycarp, a Full-Stack Developer focused on
-                    building modern, responsive, and user-friendly web
-                    applications. I turn ideas into practical digital solutions
-                    through clean code, thoughtful design, and continuous
-                    learning.
+                    I'm Agbor Etah Polycarp, a Full-Stack Developer specializing
+                    in React, Node.js and MongoDB. I build responsive,
+                    user-friendly applications with practical solutions to
+                    real-world problems.
                 </p>
                 <div className="mt-8 flex flex-wrap gap-4">
                     <a
